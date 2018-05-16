@@ -44,7 +44,7 @@
 
 - **22.** What specific rights will come with my investment?
 
-- **23.** Do you provide financial statements?  If so, are they audited? By which company?
+- **23.** Are there financial statements?  If so, are they audited? By which company?
 
 - **24.** How, when, and at what cost can I sell my investment?  Will I have the right to give the token - or coin -  back to the company, or to receive a refund?  Can I resell the coin or token? If so, what are the limitations on my ability to resell?
 

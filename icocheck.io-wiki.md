@@ -40,7 +40,7 @@
 
 - **20.** Can American investors participate in the sale? If yes did you secure Reg-D?
 
-- **21.** Where is the funds I will provide going to go? What will the funds be used for?  Are they going to be used to "cash out" others?
+- **21.** Where are the funds I will provide going to go? What will the funds be used for?  Are they going to be used to "cash out" others?
 
 - **22.** What specific rights will come with my investment?
 

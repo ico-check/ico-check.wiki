@@ -56,4 +56,4 @@
 
 - **28.** If I do have legal rights can I effectively enforce them? Will there be adequate funds to compensate me, if my rights are violated?
 
-- **29.** SpaceX raised $100K for it's seed round. Why does your blockchain project need millions of dollars?
+- **29.** Airbnb raised $20K for it's seed round. Why does your blockchain project need millions of dollars?

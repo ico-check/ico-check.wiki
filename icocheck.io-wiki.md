@@ -26,13 +26,13 @@
 
 - **13.** Is vesting for Team and Advisors coded in the smart contract?
 
-- **14.** Is your smart contract deployed for the ICO?
+- **14.** Is your smart contract deployed? If you yes please provide the contract address.
 
 - **15.** Was your smart contract audited by an independent cybersecurity company? If yes by which one? 
 
 - **16.** Could you provide a link to your github repo?
 
-- **17.** Do you have a working product on a testnet? Will mainnet be launched before the crowdsale?
+- **17.** Do you have a working product on a testnet? Will mainnet be launched before the crowdsale? if you are not having an ico when will mainnet be available?
 
 - **18.** Has the code for your product been published? Has it been audited by an independent cybersecurity company? If yes by which company? 
 

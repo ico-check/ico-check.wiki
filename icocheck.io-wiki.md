@@ -1,4 +1,4 @@
-# Questions to ask before investing in an ICO
+# Questions to ask before investing in an ICO / Project / Startup
 
 - **1.** Where is your company registered? Could I have a copy of the Certificate of Incorporation, list of directors and registered office address?
 

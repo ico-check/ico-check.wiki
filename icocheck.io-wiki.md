@@ -58,5 +58,5 @@
 
 - **29.** Airbnb raised $20K for it's seed round. Why does your blockchain project need millions of dollars?
 
-### Some question taken from SEC Chairman Jay Clayton
+### Some of the above questions are from SEC Chairman Jay Clayton
 - Source: https://www.sec.gov/news/public-statement/statement-clayton-2017-12-11

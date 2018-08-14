@@ -57,3 +57,6 @@
 - **28.** If I do have legal rights can I effectively enforce them? Will there be adequate funds to compensate me, if my rights are violated?
 
 - **29.** Airbnb raised $20K for it's seed round. Why does your blockchain project need millions of dollars?
+
+### Some question taken from SEC Chairman Jay Clayton
+- Source: https://www.sec.gov/news/public-statement/statement-clayton-2017-12-11

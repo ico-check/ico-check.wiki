@@ -26,7 +26,7 @@
 
 - **13.** Is vesting for Team and Advisors coded in the smart contract?
 
-- **14.** Is your smart contract deployed? If you yes please provide the contract address.
+- **14.** Is your smart contract deployed? If yes please provide the contract address.
 
 - **15.** Was your smart contract audited by an independent cybersecurity company? If yes by which one? 
 

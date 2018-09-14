@@ -20,7 +20,7 @@
 
 - **10.** What is your company's cash burn rate?
 
-- **11.** How much are you planning to immediately cash-out post token sale? What's the cash-out schedule?
+- **11.** How much are you planning to immediately cash-out post token sale and what's the schedule? Please describe.
 
 - **12.** Is your company GDPR compliant?
 

@@ -20,43 +20,45 @@
 
 - **10.** What is your company's cash burn rate?
 
-- **11.** Is your company GDPR compliant?
+- **11.** How much are you planning to immediately cash-out post token sale? What's the cash-out schedule?
 
-- **12.** What is the vesting schedule for Team and Advisors token?
+- **12.** Is your company GDPR compliant?
 
-- **13.** Is vesting for Team and Advisors coded in the smart contract?
+- **13.** What is the vesting schedule for Team and Advisors token?
 
-- **14.** Is your smart contract deployed? If yes please provide the contract address.
+- **14.** Is vesting for Team and Advisors coded in the smart contract?
 
-- **15.** Was your smart contract audited by an independent cybersecurity company? If yes by which one? 
+- **15.** Is your smart contract deployed? If yes please provide the contract address.
 
-- **16.** Could you provide a link to your github repo?
+- **16.** Was your smart contract audited by an independent cybersecurity company? If yes by which one? 
 
-- **17.** Do you have a working product on a testnet? Will mainnet be launched before the crowdsale? if you are not having an ico when will mainnet be available?
+- **17.** Could you provide a link to your github repo?
 
-- **18.** Has the code for your product been published? Has it been audited by an independent cybersecurity company? If yes by which company? 
+- **18.** Do you have a working product on a testnet? Will mainnet be launched before the crowdsale? if you are not having an ico when will mainnet be available?
 
-- **19.** Are you using a reputable 3rd party for KYC verification? How safe would it be for me to upload my ID on your site?
+- **19.** Has the code for your product been published? Has it been audited by an independent cybersecurity company? If yes by which company? 
 
-- **20.** Can American investors participate in the sale? If yes did you secure Reg-D?
+- **20.** Are you using a reputable 3rd party for KYC verification? How safe would it be for me to upload my ID on your site?
 
-- **21.** Where are the funds I will provide going to go? What will the funds be used for?  Are they going to be used to "cash out" others?
+- **21.** Can American investors participate in the sale? If yes did you secure Reg-D?
 
-- **22.** What specific rights will come with my investment?
+- **22.** Where are the funds I will provide going to go? What will the funds be used for?  Are they going to be used to "cash out" others?
 
-- **23.** Are there financial statements?  If so, are they audited? By which company?
+- **23.** What specific rights will come with my investment?
 
-- **24.** How, when, and at what cost can I sell my investment?  Will I have the right to give the token - or coin -  back to the company, or to receive a refund?  Can I resell the coin or token? If so, what are the limitations on my ability to resell?
+- **24.** Are there financial statements?  If so, are they audited? By which company?
 
-- **25.** If a digital wallet is involved, what happens if I lose the key?  Will I still have access to my investment?
+- **25.** How, when, and at what cost can I sell my investment?  Will I have the right to give the token - or coin -  back to the company, or to receive a refund?  Can I resell the coin or token? If so, what are the limitations on my ability to resell?
 
-- **26.** Has the offering been structured to comply with the securities laws? If not,  what implications will that have for the stability of the enterprise and the value of my investment?
+- **26.** If a digital wallet is involved, what happens if I lose the key?  Will I still have access to my investment?
 
-- **27.** What are the legal protections available in the event of fraud, hack, malware or a downturn in business prospects?  Who will be responsible for reimbursing my investment if something goes wrong?
+- **27.** Has the offering been structured to comply with the securities laws? If not,  what implications will that have for the stability of the enterprise and the value of my investment?
 
-- **28.** If I do have legal rights can I effectively enforce them? Will there be adequate funds to compensate me, if my rights are violated?
+- **28.** What are the legal protections available in the event of fraud, hack, malware or a downturn in business prospects?  Who will be responsible for reimbursing my investment if something goes wrong?
 
-- **29.** Airbnb raised $20K for it's seed round. Why does your blockchain project need millions of dollars?
+- **29.** If I do have legal rights can I effectively enforce them? Will there be adequate funds to compensate me, if my rights are violated?
+
+- **30.** Airbnb raised $20K for it's seed round. Why does your blockchain project need millions of dollars?
 
 ### Some of the above questions are from SEC Chairman Jay Clayton
 - Source: https://www.sec.gov/news/public-statement/statement-clayton-2017-12-11

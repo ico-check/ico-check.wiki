@@ -26,7 +26,7 @@
 
 - **13.** Is your company GDPR compliant?
 
-- **14.** How much did you pay influencers/youtubers/advisors to promote your project? Did you give them token discounts and if so, what is their vesting schedule? Please describe.
+- **14.** How much did you pay influencers/youtubers/advisors to promote your project? Did you give them token discounts? What is their vesting schedule? Please describe.
 
 - **15.** What is the vesting schedule for Team and Advisors token?
 

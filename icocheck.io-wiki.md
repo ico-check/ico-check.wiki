@@ -4,7 +4,7 @@
 
 - **2.** Does your company have registered intellectual property? 
 
-- **3.** Can you provide your Cap Table?
+- **3.** Can you provide your Capitalization Table?
 
 - **4.** Has there been any change in the shareholders in the past 12 months? Please describe. 
 
